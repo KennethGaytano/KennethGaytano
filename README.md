@@ -157,8 +157,15 @@ A collection of personal pages, experiments, and coursework-related web projects
 
 ## 05 — Contribution Activity
 
+
+## 05 — Contribution Activity
+
 <p align="center">
-  <img width="100%" src="https://github.com/user-attachments/assets/fae08735-0d47-419e-a239-4854dedc952a" alt="GitHub contribution activity" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=KennethGaytano&bg_color=0d1117&color=22d3ee&line=0891b2&point=67e8f9&area=true&hide_border=true&custom_title=Kenneth's%20Contribution%20Graph"
+    width="100%"
+    alt="GitHub Contribution Graph"
+  />
 </p>
 
 ---
