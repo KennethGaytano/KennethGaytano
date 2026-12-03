@@ -1,5 +1,3 @@
-# ================= HEADER =================
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=190&section=header&text=Kenneth%20Gaytano&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=ICT%20Student%20%7C%20Aspiring%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="Kenneth Gaytano header" />
 </p>
