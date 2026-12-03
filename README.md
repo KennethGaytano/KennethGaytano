@@ -112,7 +112,7 @@ Personal pages and coursework.
 ## ~/activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=KennethGaytano&bg_color=00000000&color=0891b2&line=0891b2&point=22d3ee&area=true&hide_border=true" alt="Contribution activity graph" />
+ <img width="676" height="221" alt="image" src="https://github.com/user-attachments/assets/fae08735-0d47-419e-a239-4854dedc952a" />
 </p>
 
 ## ~/dev-quotes
