@@ -77,7 +77,7 @@ A curated collection of picture-perfect places, built as a web project.
 </details>
 
 <details>
-<summary><b>🔌 CircuitSim</b> · <code>PureBasic</code></summary>
+<summary><b>🔌 CircuitSim</b> · <code>Javascript</code></summary>
 
 <br>
 
