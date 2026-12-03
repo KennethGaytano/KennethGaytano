@@ -157,20 +157,33 @@ A collection of personal pages, experiments, and coursework-related web projects
 
 ## 05 — Contribution Activity
 
+<div align="center">
 
-## 05 — Contribution Activity
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=KennethGaytano&bg_color=0d1117&color=22d3ee&line=0891b2&point=67e8f9&area=true&hide_border=true&custom_title=Kenneth's%20Contribution%20Graph"
+  width="100%"
+  alt="GitHub Contribution Graph"
+/>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=KennethGaytano&bg_color=0d1117&color=22d3ee&line=0891b2&point=67e8f9&area=true&hide_border=true&custom_title=Kenneth's%20Contribution%20Graph"
-    width="100%"
-    alt="GitHub Contribution Graph"
-  />
-</p>
+</div>
 
 ---
 
-## 06 — Let's Connect
+## 06 — Contribution Snake
+
+<div align="center">
+
+<img
+  src="https://raw.githubusercontent.com/KennethGaytano/KennethGaytano/output/github-contribution-grid-snake-dark.svg"
+  width="100%"
+  alt="GitHub Contribution Snake"
+/>
+
+</div>
+
+---
+
+## 07 — Let's Connect
 
 I'm open to learning opportunities, collaborations, feedback, and interesting projects.
 
