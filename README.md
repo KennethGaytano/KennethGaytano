@@ -1,5 +1,4 @@
-
-<!-- ================= HEADER ================= -->
+# ================= HEADER =================
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=190&section=header&text=Kenneth%20Gaytano&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=ICT%20Student%20%7C%20Aspiring%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="Kenneth Gaytano header" />
@@ -129,7 +128,7 @@
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=KennethGaytano&show_icons=true&theme=tokyonight&hide_border=true&title_color=22d3ee&icon_color=22d3ee&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=KennethGaytano&layout=compact&theme=tokyonight&hide_border=true&title_color=22d3ee&langs_count=6" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=KennethGaytano&layout=compact&theme=tokyonight&hide_border=true&title_color=22d3ee&langs_count=6&hide=PureBasic" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -176,9 +175,4 @@
 <!-- ================= FOOTER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=110&section=footer" width="100%" alt="Footer wave" />
-</p>
-
-<p align="center">
-  <sub>Designed with curiosity · © 2026 Kenneth Gaytano</sub>
-</p>
+  <img src="https://capsule-render.vercel.app/api?type
