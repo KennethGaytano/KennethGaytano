@@ -1,214 +1,118 @@
 
+<!-- HEADER -->
+<div align="center">
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+# KENNETH GAYTANO
 
-\<!--                        HEADER                                   -->
+### ICT Student · Aspiring Web Developer
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+Building projects, exploring technologies, and learning through code.
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:164e63,100:0891b2&height=220&section=header&text=KENNETH%20GAYTANO&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=ICT%20STUDENT%20%7C%20ASPIRING%20WEB%20DEVELOPER&descSize=15&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:0f172a,50:164e63,100:0891b2\&height=220\&section=header\&text=KENNETH%20GAYTANO\&fontSize=48\&fontColor=ffffff\&fontAlignY=42\&desc=ICT%20STUDENT%20%7C%20ASPIRING%20WEB%20DEVELOPER\&descSize=15\&descAlignY=65\&animation=fadeIn)" width="100%" />
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-KennethGaytano-181717?style=flat-square&logo=github)](https://github.com/KennethGaytano)
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&lines=Building+things+for+the+web.;Learning+by+creating+real+projects.;Turning+ideas+into+working+applications.;Always+experimenting.+Always+improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=550\&lines=Building+things+for+the+web.;Learning+by+creating+real+projects.;Turning+ideas+into+working+applications.;Always+experimenting.+Always+improving)." />
-\</p>
+</div>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/KennethGaytano](https://github.com/KennethGaytano)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-KennethGaytano-0f172a?style=flat-square&logo=github&logoColor=22d3ee](https://img.shields.io/badge/GitHub-KennethGaytano-0f172a?style=flat-square\&logo=github\&logoColor=22d3ee)" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=KennethGaytano&style=flat-square&color=0891b2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=KennethGaytano\&style=flat-square\&color=0891b2\&label=PROFILE+VIEWS)" />
-\</p>
+---
 
-\<br>
+## About Me
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+Hi! I'm **Kenneth**, an ICT student passionate about web development and building interactive applications.
 
-\<!--                        ABOUT                                   -->
+- Currently learning JavaScript and web development.
+- Interested in UI/UX design and interactive applications.
+- Building educational tools and personal projects.
+- Learning by experimenting and creating real-world projects.
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+---
 
-## `01` — About Me
+## Tech Stack
 
-Hi! I'm **Kenneth**, an ICT student interested in web development, programming, and building interactive applications.
+<div align="center">
 
-I enjoy turning ideas into actual projects, experimenting with different technologies, and learning through hands-on development.
+**Languages**
 
-```yaml
-name: Kenneth Gaytano
-role: ICT Student
-focus:
-  - Web Development
-  - JavaScript
-  - UI/UX Design
-  - Interactive Applications
-
-currently_learning: Building better web applications
-currently_building: Educational tools and personal projects
-mindset: Learn → Build → Improve → Repeat
-```
-
-\<br>
-
-\<!-- ═══════════════════════════════════════════════════════════════ -->
-
-\<!--                        TECH STACK                              -->
-
-\<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `02` — Tech Stack
-
-**Languages & Development**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,python](https://skillicons.dev/icons?i=html,css,js,python)" />
-\</p>
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Tools & Platforms**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github,supabase,postgres](https://skillicons.dev/icons?i=vscode,git,github,supabase,postgres)" />
-\</p>
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-\<br>
+</div>
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+---
 
-\<!--                        PROJECTS                                -->
-
-\<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `03` — Featured Projects
-
-A collection of projects I've developed while learning and experimenting with web technologies.
-
-\<table width="100%">
-\<tr>
-\<td width="50%" valign="top">
+## Featured Projects
 
 ### ⚡ Dashly
-
 **Personal Productivity Dashboard**
 
-An AI-assisted productivity dashboard designed to organize tasks, calendar events, notes, goals, progress, and study sessions.
-
-`HTML` `CSS` `JavaScript`
+An AI-assisted dashboard for managing tasks, calendar events, notes, goals, and study sessions.
 
 [View Repository →](https://github.com/KennethGaytano/Dashly)
 
-\</td>
-\<td width="50%" valign="top">
-
 ### 🔌 CircuitSim
-
 **Interactive Circuit Simulation**
 
-An educational web-based simulation project focused on basic electrical circuit construction, analysis, and troubleshooting.
-
-`JavaScript` `HTML` `CSS`
+An educational web-based simulation for basic electrical circuit construction, analysis, and troubleshooting.
 
 [View Repository →](https://github.com/KennethGaytano/CircuitSim)
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
 ### ☕ Gaytano's Coffee Stop
-
 **Coffee Shop Website**
 
-A coffee shop web project featuring a simple product presentation and cozy visual design.
-
-`HTML` `CSS`
+A coffee shop website featuring product displays and a cozy visual design.
 
 [View Repository →](https://github.com/KennethGaytano/Gaytanos-coffee-stop)
 
-\</td>
-\<td width="50%" valign="top">
-
 ### 📸 IG-worthy-spots
-
 **Travel & Photography Website**
 
-A curated collection of picture-perfect places presented through a web-based project.
-
-`HTML` `CSS`
+A collection of picture-perfect places presented through a web project.
 
 [View Repository →](https://github.com/KennethGaytano/IG-worthy-spots)
 
-\</td>
-\</tr>
-\<tr>
-\<td colspan="2" valign="top">
-
 ### 📁 Gaytano_Kenneth
-
 **Personal Web Projects**
 
-A collection of personal pages, experiments, and coursework-related web projects.
-
-`HTML` `CSS` `JavaScript`
+A collection of personal pages, experiments, and coursework.
 
 [View Repository →](https://github.com/KennethGaytano/Gaytano_Kenneth)
 
-\</td>
-\</tr>
-\</table>
+---
 
-\<br>
+## GitHub Statistics
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+<div align="center">
 
-\<!--                        GITHUB STATS                            -->
+<img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=KennethGaytano&show_icons=true&theme=tokyonight&hide_border=true&title_color=22d3ee&icon_color=22d3ee" />
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+<img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=KennethGaytano&layout=compact&theme=tokyonight&hide_border=true&title_color=22d3ee" />
 
-## `04` — GitHub Statistics
+<img width="70%" src="https://streak-stats.demolab.com?user=KennethGaytano&theme=tokyonight&hide_border=true&ring=22d3ee&fire=0891b2" />
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats-five-sigma-99.vercel.app/api?username=KennethGaytano&show_icons=true&theme=transparent&hide_border=true&title_color=22d3ee&icon_color=22d3ee&text_color=94a3b8&rank_icon=github](https://github-readme-stats-five-sigma-99.vercel.app/api?username=KennethGaytano\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=22d3ee\&icon_color=22d3ee\&text_color=94a3b8\&rank_icon=github)" />
-&#x20; \<img height="170" src="[https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=KennethGaytano&layout=compact&theme=transparent&hide_border=true&title_color=22d3ee&text_color=94a3b8&langs_count=8](https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=KennethGaytano\&layout=compact\&theme=transparent\&hide_border=true\&title_color=22d3ee\&text_color=94a3b8\&langs_count=8)" />
-\</p>
+</div>
 
-\<p align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=KennethGaytano&theme=transparent&hide_border=true&ring=22d3ee&fire=0891b2&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b](https://streak-stats.demolab.com?user=KennethGaytano\&theme=transparent\&hide_border=true\&ring=22d3ee\&fire=0891b2\&currStreakLabel=22d3ee\&sideLabels=94a3b8\&dates=64748b)" />
-\</p>
+---
 
-\<br>
+## Connect With Me
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+<div align="center">
 
-\<!--                        ACTIVITY                                -->
+[![GitHub](https://img.shields.io/badge/GitHub-KennethGaytano-181717?style=for-the-badge&logo=github)](https://github.com/KennethGaytano)
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kennethgaytano@gmail.com)
 
-## `05` — Contribution Activity
+<br>
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/fae08735-0d47-419e-a239-4854dedc952a](https://github.com/user-attachments/assets/fae08735-0d47-419e-a239-4854dedc952a)" width="100%" alt="GitHub contribution activity" />
-\</p>
+*Learn. Build. Experiment. Improve.*
 
-\<br>
+© 2026 Kenneth Gaytano
 
-\<!-- ═══════════════════════════════════════════════════════════════ -->
-
-\<!--                        CONTACT                                 -->
-
-\<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## `06` — Let's Connect
-
-I'm open to learning opportunities, collaborations, feedback, and interesting projects.
-
-\<p align="center">   \<a href="[https://github.com/KennethGaytano](https://github.com/KennethGaytano)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:kennethgaytano\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
-\<br>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:164e63,100:0f172a&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891b2,50:164e63,100:0f172a\&height=120\&section=footer)" width="100%" />
-\</p>
-
-\<p align="center">
-&#x20; \<sub>Designed with curiosity. Built with code. Improved with every commit.\</sub>
-&#x20; \<br>
-&#x20; \<sub>© 2026 Kenneth Gaytano\</sub>
-\</p>
+</div>
