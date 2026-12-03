@@ -1,7 +1,7 @@
 ## Delivery pipeline
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kennethgaytano"><img src="https://www.gitskins.com/api/section/hero?username=kennethgaytano&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F289324635%3Fu%3Dcd3a092c664928f109a6fa3cb0301a75efee1afa%26v%3D4" alt="kennethgaytano hero visual" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kennethgaytano"><img src="" alt="kennethgaytano hero visual" /></a>
 </p>
 
 **Kenneth Shan P. Gaytano** · Future Frontend or full-stack engineer
