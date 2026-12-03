@@ -8,7 +8,7 @@
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Student
 LOCATION    = remote
 PUBLIC_REPOS = 7
 COMMUNITY   = 1 followers</code></pre>
