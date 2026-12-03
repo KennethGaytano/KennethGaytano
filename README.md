@@ -21,7 +21,7 @@
 ╰───────────────────────────────────────────────────╯
 ```
 
-## ~/whoami
+## who am i
 
 |  |  |
 |---|---|
@@ -33,7 +33,7 @@
 
 > *"Good design gets out of the way. I try to build like that."*
 
-## ~/stack
+## stack
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -41,7 +41,7 @@
   </a>
 </p>
 
-## ~/projects
+## projects
 
 <details open>
 <summary><b>⚡ Dashly</b> · <code>JavaScript</code></summary>
@@ -98,7 +98,7 @@ Personal pages and coursework.
 
 </details>
 
-## ~/metrics
+## metrics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=KennethGaytano&show_icons=true&theme=tokyonight&title_color=0891b2&icon_color=0891b2&hide_border=true&bg_color=00000000&count_private=true&include_private=true&rank_icon=github&border_radius=20" alt="GitHub stats" />
@@ -109,19 +109,19 @@ Personal pages and coursework.
   <img src="https://streak-stats.demolab.com?user=KennethGaytano&locale=en&background=00000000&stroke=0891b2&ring=0891b2&fire=22d3ee&currStreakNum=e2e8f0&sideNums=c9d1d9&sideLabels=c9d1d9&currStreakLabel=22d3ee&dates=c9d1d9&hide_border=true&border_radius=20" alt="GitHub streak" />
 </p>
 
-## ~/activity
+## activity
 
 <p align="center">
  <img width="676" height="221" alt="image" src="https://github.com/user-attachments/assets/fae08735-0d47-419e-a239-4854dedc952a" />
 </p>
 
-## ~/dev-quotes
+## dev-quotes
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
 </p>
 
-## ~/connect
+## connect
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=KennethGaytano&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS">
