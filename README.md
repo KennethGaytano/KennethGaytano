@@ -1,51 +1,142 @@
-## Delivery pipeline
-
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kennethgaytano"><img src="https://www.gitskins.com/api/section/hero?username=kennethgaytano&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F289324635%3Fu%3Dcd3a092c664928f109a6fa3cb0301a75efee1afa%26v%3D4" alt="kennethgaytano hero visual" /></a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=190&section=header&text=Hey,%20I'm%20Kenneth%20Gaytano&fontSize=42&fontColor=ffffff&fontAlignY=34&desc=ICT%20student%20%C2%B7%20aspiring%20web%20developer&descAlignY=55&descSize=18" alt="Kenneth Gaytano banner" />
 </p>
 
-
-**Kenneth Shan P. Gaytano** · Future Frontend or full-stack engineer
-
-## Operating principles
-
-<pre><code>ROLE        = Student
-LOCATION    = remote
-PUBLIC_REPOS = 7
-COMMUNITY   = 1 followers</code></pre>
-
-Building useful things and learning in public.
-
-## Infrastructure shipped
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=kennethgaytano&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F289324635%3Fu%3Dcd3a092c664928f109a6fa3cb0301a75efee1afa%26v%3D4" alt="kennethgaytano projects visual" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=0891b2&center=true&vCenter=true&width=560&height=50&lines=Turning+ideas+into+interfaces;Building+websites+one+commit+at+a+time;Learning+in+public%2C+failing+forward;Ship+it%2C+then+make+it+prettier" alt="Typing headlines" />
 </p>
 
-## Uptime in motion
+## ▶ boot.log
+
+```text
+╭───────────────────────────────────────────────────╮
+│  BOOTING KennethGaytanoOS v3.0 …                  │
+│                                                   │
+│  [ OK ] loading curiosity.ko                      │
+│  [ OK ] mounting /projects ......... 7 repos found│
+│  [ OK ] injecting caffeine into /dev/brain        │
+│  [WARN] sleep.service not responding              │
+│                                                   │
+│  STATUS: ONLINE — learning in progress            │
+╰───────────────────────────────────────────────────╯
+```
+
+## ~/whoami
+
+|  |  |
+|---|---|
+| 🌱 | **currently learning** — web development, JavaScript, UI design, app building |
+| 🔭 | **currently building** — interactive educational apps and small experiments |
+| 🤝 | **open to** — feedback, collaboration, and creative challenges |
+| ⚡ | **fun fact** — I learn best by shipping things and breaking them on purpose |
+| 😄 | **pronouns** — he/him |
+
+> *"Good design gets out of the way. I try to build like that."*
+
+## ~/stack
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kennethgaytano&theme=github-dark" alt="kennethgaytano contribution activity" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,html,css,js,postgres,supabase,vscode,git,github&theme=dark" alt="Tech stack icons" />
+  </a>
 </p>
 
-## Service signals
+## ~/projects
+
+<details open>
+<summary><b>⚡ Dashly</b> · <code>JavaScript</code></summary>
+
+<br>
+
+AI-assisted personal productivity dashboard — tasks, calendar, notes, goals, progress and study sessions in one place. Built with HTML, CSS and vanilla JavaScript.
+
+`⭐ 0` `🍴 0` · [view repository →](https://github.com/KennethGaytano/Dashly)
+
+</details>
+
+<details>
+<summary><b>☕ Gaytanos-coffee-stop</b> · <code>HTML</code></summary>
+
+<br>
+
+A cozy corner of the web — one of my HTML builds.
+
+`⭐ 0` `🍴 0` · [view repository →](https://github.com/KennethGaytano/Gaytanos-coffee-stop)
+
+</details>
+
+<details>
+<summary><b>📸 IG-worthy-spots</b> · <code>HTML</code></summary>
+
+<br>
+
+A curated collection of picture-perfect places, built as a web project.
+
+`⭐ 0` `🍴 0` · [view repository →](https://github.com/KennethGaytano/IG-worthy-spots)
+
+</details>
+
+<details>
+<summary><b>🔌 CircuitSim</b> · <code>PureBasic</code></summary>
+
+<br>
+
+Circuit simulation experiment.
+
+`⭐ 0` `🍴 0` · [view repository →](https://github.com/KennethGaytano/CircuitSim)
+
+</details>
+
+<details>
+<summary><b>📁 Gaytano_Kenneth</b> · <code>HTML</code></summary>
+
+<br>
+
+Personal pages and coursework.
+
+`⭐ 0` `🍴 0` · [view repository →](https://github.com/KennethGaytano/Gaytano_Kenneth)
+
+</details>
+
+## ~/metrics
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=kennethgaytano&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F289324635%3Fu%3Dcd3a092c664928f109a6fa3cb0301a75efee1afa%26v%3D4" alt="kennethgaytano stats visual" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=KennethGaytano&show_icons=true&theme=tokyonight&title_color=0891b2&icon_color=0891b2&hide_border=true&bg_color=00000000&count_private=true&include_private=true&rank_icon=github&border_radius=20" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=KennethGaytano&layout=compact&theme=tokyonight&title_color=0891b2&icon_color=0891b2&hide_border=true&bg_color=00000000&langs_count=8&border_radius=20" alt="Top languages" />
 </p>
-
-<p><code>228 contributions</code> · <code>1 day streak</code></p>
-
-## Platform toolkit
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white)
-
-## Keep it moving
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=kennethgaytano&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F289324635%3Fu%3Dcd3a092c664928f109a6fa3cb0301a75efee1afa%26v%3D4" alt="kennethgaytano social visual" />
+  <img src="https://streak-stats.demolab.com?user=KennethGaytano&locale=en&background=00000000&stroke=0891b2&ring=0891b2&fire=22d3ee&currStreakNum=e2e8f0&sideNums=c9d1d9&sideLabels=c9d1d9&currStreakLabel=22d3ee&dates=c9d1d9&hide_border=true&border_radius=20" alt="GitHub streak" />
 </p>
 
-<a href="https://github.com/kennethgaytano">GitHub</a>
+## ~/activity
 
-<p align="center"><sub>Kenneth Shan P. Gaytano · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kennethgaytano">GitSkins</a></sub></p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=KennethGaytano&bg_color=00000000&color=0891b2&line=0891b2&point=22d3ee&area=true&hide_border=true" alt="Contribution activity graph" />
+</p>
+
+## ~/dev-quotes
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+</p>
+
+## ~/connect
+
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=KennethGaytano&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS">
+    <img src="https://komarev.com/ghpvc/?username=KennethGaytano&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+  <a href="https://github.com/KennethGaytano">
+    <img src="https://img.shields.io/badge/GitHub-KennethGaytano-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:kennethgaytano@gmail.com">
+    <img src="https://img.shields.io/badge/Email-kennethgaytano%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=110&section=footer" alt="Footer wave" />
+</p>
+
+<p align="center"><i>compiled with curiosity · © 2026 Kenneth Gaytano</i></p>
