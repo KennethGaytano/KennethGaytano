@@ -1,131 +1,176 @@
- 
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=190&section=header&text=Kenneth%20Gaytano&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=ICT%20Student%20%7C%20Aspiring%20Web%20Developer&descAlignY=58&descSize=18" width="100%" alt="Kenneth Gaytano header" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=200&section=header&text=Kenneth%20Gaytano&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Frontend%20Developer&descAlignY=60&descSize=18" width="100%" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Hello%2C+World!;Building+things+for+the+web.;Learning+through+every+project.;Always+improving+my+craft." alt="Typing animation" />
+</p>
 
-# Hi, I'm Kenneth Gaytano 👋
-
-### Aspiring Frontend Developer | BTLED-ICT Student
-
-Building ideas into reality through code and creativity.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0891b2?style=for-the-badge&logo=vercel&logoColor=white)](https://kenneth-gaytano.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/KennethGaytano)
-
-</div>
-
----
-
-## About Me
-
-I'm Kenneth, a BTLED-ICT student and aspiring Frontend Developer who enjoys building websites and experimenting with new technologies.
-
-- 💻 Focused on responsive landing pages and interactive web applications.
-- 🎨 Interested in clean UI, modern layouts, and user experiences.
-- 🤖 Exploring AI-assisted development and vibe coding.
-- 🌱 Continuously learning and improving through hands-on projects.
-- 🚀 Turning ideas into functional websites.
+<p align="center">
+  <a href="https://github.com/KennethGaytano">
+    <img src="https://img.shields.io/badge/GitHub-KennethGaytano-0d1117?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub" />
+  </a>
+  <a href="mailto:kennethgaytano@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+</p>
 
 ---
 
-## Tech Stack
+<!-- ================= ABOUT ME ================= -->
 
-**Frontend Development**
+<h2 align="center">ABOUT ME</h2>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<p align="center">
+  I'm Kenneth, an ICT student who enjoys building websites and interactive applications.
+  <br />
+  I learn by experimenting, creating projects, and improving my coding skills.
+</p>
 
-**Tools & Workflow**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**Currently Exploring**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-0891b2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Currently-Learning-0891b2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mindset-Always%20Learning-0891b2?style=flat-square" />
+</p>
 
 ---
 
-## Featured Projects
+<!-- ================= TECH STACK ================= -->
 
-### 01. Personal Portfolio
+<h2 align="center">TECHNOLOGIES</h2>
 
-My personal portfolio showcasing my skills, projects, and development journey.
+<p align="center"><b>Languages</b></p>
 
-- Responsive design
-- Dark and light mode
-- Smooth animations
-- Contact section
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" alt="Programming languages" />
+</p>
 
-**Built with:** HTML, CSS, JavaScript
+<p align="center"><b>Tools & Platforms</b></p>
 
-[🌐 Live Website](https://kenneth-gaytano.vercel.app/)
-
----
-
-### 02. CircuitSim
-
-An interactive web-based simulation project focused on basic electrical circuit construction, analysis, and troubleshooting.
-
-**Built with:** HTML, CSS, JavaScript
-
-[💻 Source Code](https://github.com/KennethGaytano/CircuitSim)
-[🌐 Live Demo](https://caferush.vercel.app/)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,supabase,postgres,vercel&theme=dark" alt="Development tools" />
+</p>
 
 ---
 
-### 03. Cafe Rush
+<!-- ================= PROJECTS ================= -->
 
-A fast-paced cafe order management game where players prepare drinks and serve customers correctly.
+<h2 align="center">SELECTED PROJECTS</h2>
 
-**Built with:** HTML, CSS, JavaScript
+<p align="center">
+  A collection of projects I've built while learning and experimenting with web technologies.
+</p>
 
-[💻 Source Code](https://github.com/KennethGaytano/Cafe_Rush)
-[🌐 Live Demo](https://circuitsim-sepia.vercel.app/)
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Dashly</h3>
+      <p>Personal productivity dashboard for organizing tasks, notes, goals, and daily activities.</p>
+      <p>
+        <code>HTML</code>
+        <code>CSS</code>
+        <code>JavaScript</code>
+      </p>
+      <a href="https://github.com/KennethGaytano/Dashly">Explore Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔌 CircuitSim</h3>
+      <p>Interactive web-based simulation for learning basic electrical circuit construction and analysis.</p>
+      <p>
+        <code>HTML</code>
+        <code>CSS</code>
+        <code>JavaScript</code>
+      </p>
+      <a href="https://github.com/KennethGaytano/CircuitSim">Explore Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ Gaytano's Coffee Stop</h3>
+      <p>A coffee shop website featuring a product menu and a simple, cozy design.</p>
+      <p>
+        <code>HTML</code>
+        <code>CSS</code>
+      </p>
+      <a href="https://github.com/KennethGaytano/Gaytanos-coffee-stop">Explore Project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📸 IG-worthy-spots</h3>
+      <p>A website showcasing picture-worthy destinations and interesting places.</p>
+      <p>
+        <code>HTML</code>
+        <code>CSS</code>
+      </p>
+      <a href="https://github.com/KennethGaytano/IG-worthy-spots">Explore Project →</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📁 Gaytano_Kenneth</h3>
+      <p>A collection of personal web projects, experiments, and coursework-related activities.</p>
+      <p>
+        <code>HTML</code>
+        <code>CSS</code>
+        <code>JavaScript</code>
+      </p>
+      <a href="https://github.com/KennethGaytano/Gaytano_Kenneth">Explore Project →</a>
+    </td>
+  </tr>
+</table>
+
 ---
 
-## GitHub Statistics
+<!-- ================= GITHUB STATISTICS ================= -->
 
-<div align="center">
+<h2 align="center">GITHUB STATISTICS</h2>
 
-<img src="https://github-readme-stats.vercel.app/api?username=KennethGaytano&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KennethGaytano&layout=compact&theme=tokyonight&hide_border=true" width="41%" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=KennethGaytano&show_icons=true&theme=tokyonight&hide_border=true&title_color=22d3ee&icon_color=22d3ee&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=KennethGaytano&layout=compact&theme=tokyonight&hide_border=true&title_color=22d3ee&langs_count=6&hide=PureBasic" alt="Most used languages" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=KennethGaytano&theme=tokyonight&hide_border=true" width="70%" />
-
-</div>
-
----
-
-## Development Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KennethGaytano&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=KennethGaytano&theme=tokyonight&hide_border=true&ring=22d3ee&fire=0891b2&currStreakLabel=22d3ee" alt="GitHub contribution streak" />
+</p>
 
 ---
 
-## Let's Connect
+<!-- ================= CONTRIBUTION CALENDAR ================= -->
 
-I'm open to discussing web development projects, creative ideas, and collaboration opportunities.
+<h2 align="center">MY CONTRIBUTION JOURNEY</h2>
 
-<div align="center">
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/22d3ee/KennethGaytano"
+    alt="Kenneth Gaytano's GitHub Contribution Calendar"
+    width="100%"
+  />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-KennethGaytano-181717?style=for-the-badge&logo=github)](https://github.com/KennethGaytano)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-0891b2?style=for-the-badge&logo=vercel)](https://kenneth-gaytano.vercel.app/)
+<p align="center">
+  <sub>Every contribution is a step forward.</sub>
+</p>
 
-<br/>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:22d3ee,100:67e8f9&height=110&section=footer" width="100%" />
+<!-- ================= CONNECT ================= -->
 
-**© Kenneth Gaytano | Built with code and creativity.**
+<h2 align="center">LET'S CONNECT</h2>
 
-</div>
+<p align="center">
+  Interested in learning, collaborating, and building useful projects.
+</p>
+
+<p align="center">
+  <a href="https://github.com/KennethGaytano">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:kennethgaytano@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<!-- ================= FOOTER ================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type
