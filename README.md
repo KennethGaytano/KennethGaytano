@@ -76,7 +76,7 @@ An interactive web-based simulation project focused on basic electrical circuit 
 **Built with:** HTML, CSS, JavaScript
 
 [💻 Source Code](https://github.com/KennethGaytano/CircuitSim)
-[🌐 Live Demo](https://circuitsim-sepia.vercel.app/)
+[🌐 Live Demo](https://caferush.vercel.app/)
 
 ---
 
@@ -87,7 +87,7 @@ A fast-paced cafe order management game where players prepare drinks and serve c
 **Built with:** HTML, CSS, JavaScript
 
 [💻 Source Code](https://github.com/KennethGaytano/Cafe_Rush)
-
+[🌐 Live Demo](https://circuitsim-sepia.vercel.app/)
 ---
 
 ## GitHub Statistics
